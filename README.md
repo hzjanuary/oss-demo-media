@@ -5,7 +5,7 @@ Authentic screenshots and short screen recordings of six running open-source pro
 | Project | Screenshot | Animated walkthrough | Capture scope |
 | --- | --- | --- | --- |
 | RAG Engine | [PNG](rag-engine/overview.png) | [GIF](rag-engine/usage.gif) | Actual Streamlit browser UI: local Qdrant and pinned CPU ONNX, synthetic document retrieval with citation. |
-| AI Gateway | [PNG](ai-gateway/overview.png) | [GIF](ai-gateway/usage.gif) | Actual Streamlit developer preview using upstream 1.66.1 and a synthetic loopback provider; no live model or release verification. |
+| AI Gateway | [PNG](ai-gateway/overview.png) | [GIF](ai-gateway/usage.gif) | Actual Streamlit Admin developer preview using upstream 1.66.1: synthetic loopback metrics, routing strategy change, reset confirmation (not executed). No live provider or release verification. |
 | LLMOps Toolkit | [PNG](llmops-toolkit/overview.png) | [GIF](llmops-toolkit/usage.gif) | Actual XFCE Terminal: FinOps dashboard, synthetic receipt, offline evaluation and terminal monitor. |
 | Multi-Agent OS | [PNG](multi-agent-os/overview.png) | [GIF](multi-agent-os/usage.gif) | Actual XFCE Terminal: CLI version, private config initialization, workflow and approval help. No workflow executed. |
 | FluxClaw | [PNG](flux-claw/overview.png) | [GIF](flux-claw/usage.gif) | Actual XFCE Terminal: disposable profile, offline doctor and empty SQLite memory; no bot/model call. |
