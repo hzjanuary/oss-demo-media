@@ -1,6 +1,6 @@
 # OSS Demo Media
 
-Authentic screenshots and short screen recordings of six running open-source projects. All captures show native terminal or browser pixels from the actual applications, with disposable synthetic data and no credentials or private records. No AI-generated visuals or recreated UI. These are narrow demonstrations, not benchmarks or production-release evidence.
+Authentic screenshots and short screen recordings of eight running software projects. All captures show native terminal or browser pixels from the actual applications, with disposable synthetic data and no credentials or private records. No AI-generated visuals or recreated UI. These are narrow demonstrations, not benchmarks or production-release evidence.
 
 | Project | Screenshot | Animated walkthrough | Capture scope |
 | --- | --- | --- | --- |
@@ -11,10 +11,17 @@ Authentic screenshots and short screen recordings of six running open-source pro
 | FluxClaw | [PNG](flux-claw/overview.png) | [GIF](flux-claw/usage.gif) | Actual XFCE Terminal: disposable profile, offline doctor and empty SQLite memory; no bot/model call. |
 | Open Companion | [PNG](open-companion/overview.png) | [GIF](open-companion/usage.gif) | Actual XFCE Terminal: static preflight using real Docker Compose CLI, not a running daemon, container or bot. |
 
+## Public read-only application demos
+
+| Project | Walkthrough | Capture scope |
+| --- | --- | --- |
+| GroMind | [GIF](gromind/usage.gif) | Real storefront search, item details, and local cart. No checkout, account, or real order. |
+| SmartPharma | [GIF](smartpharma/usage.gif) | Real synthetic inventory dashboard, FEFO risk filter, SKU search and estimated reports. No stock changes or live database. |
+
 Each source repository embeds these media files using a commit-pinned raw URL. Media is maintained separately to preserve source-only repository policies.
 
-The demonstrations were captured in isolated local Linux desktop environments. PNGs are actual window or browser screenshots. The walkthroughs use a roughly 24 fps playback cadence; natural holds may be coalesced and captured dropped intervals may repeat real frames. Browser demos use a small white pointer with a dark outline, subtle click feedback at actual interactions, and zoom only on important actions; terminal-only workflows retain the native caret without fabricated mouse clicks.
+The demonstrations were captured in isolated local Linux desktop environments. PNGs are actual window or browser screenshots. Natural holds may be coalesced and captured dropped intervals may repeat real frames. Browser demos use a small white pointer with a dark outline, subtle click feedback at actual interactions, and zoom only on important actions; terminal-only workflows retain the native caret without fabricated mouse clicks.
 
 ## Gateway admin-only preview (draft)
 
-The current main-branch admin capture above remains accurate to the existing source. The proposed dark dashboard with five observed-metric charts and admin-only tab layout is a **draft feature preview**, not merged or released. See [PR #10](https://github.com/hzjanuary/ai-gateway-multi-node/pull/10): [screenshot](ai-gateway/admin-preview.png) and [24 fps GIF](ai-gateway/admin-preview.gif). The preview uses synthetic loopback traffic; existing security checks still block release.
+The current main-branch admin capture above remains accurate to the existing source. The proposed dark dashboard with five observed-metric charts and admin-only tab layout is a **draft feature preview**, not merged or released. See [PR #10](https://github.com/hzjanuary/ai-gateway-multi-node/pull/10): [screenshot](ai-gateway/admin-preview.png) and [GIF](ai-gateway/admin-preview.gif). The preview uses synthetic loopback traffic; existing security checks still block release.
